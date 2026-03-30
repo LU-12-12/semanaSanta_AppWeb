@@ -1,67 +1,84 @@
 :root {
-    --purple: #4a148c;
-    --gold: #ffd700;
-    --pink: #ff80ab;
-    --blue: #4dd0e1;
-    --red: #ff5252;
+    --bruno-green: #2e7d32;
+    --sand: #c2b280;
+    --vision-glow: #00ff41;
+    --dark-cave: #1a1a1a;
 }
 
 body {
-    background-color: #fdf0d5;
+    background-color: var(--dark-cave);
     display: flex;
     justify-content: center;
     padding: 20px;
-    font-family: 'Verdana', sans-serif;
+    font-family: 'Courier New', Courier, monospace;
+    overflow-x: hidden;
 }
 
 .casita-container {
-    background: white;
+    background: #262626;
     padding: 30px;
-    border: 6px solid var(--purple);
-    border-radius: 15px;
+    border: 5px solid var(--bruno-green);
+    border-radius: 10px;
     text-align: center;
-    box-shadow: 12px 12px 0px rgba(74, 20, 140, 0.2);
+    box-shadow: 0 0 20px var(--bruno-green);
+    position: relative;
+    z-index: 10;
 }
 
 .titulo-encanto {
-    font-size: 2.5rem;
-    color: white;
-    -webkit-text-stroke: 1px var(--purple);
-    text-shadow: 3px 3px 0 var(--purple);
+    font-size: 2.2rem;
+    color: var(--vision-glow);
+    text-shadow: 2px 2px 0px #000;
 }
 
-.vela-madridgal { font-size: 3.5rem; margin: 10px 0; }
+.vela-madridgal { font-size: 4rem; margin: 10px 0; transition: 0.3s; }
+.vela-prendida { animation: brilloBruno 1s infinite alternate; }
 
-.vela-prendida { animation: brillo 1s ease; }
-
-@keyframes brillo {
-    50% { transform: scale(1.3); text-shadow: 0 0 30px var(--gold); }
+@keyframes brilloBruno {
+    from { transform: scale(1); text-shadow: 0 0 10px var(--vision-glow); }
+    to { transform: scale(1.2); text-shadow: 0 0 30px var(--vision-glow); }
 }
-
-.botonera-flores { display: flex; gap: 10px; justify-content: center; margin-top: 15px; }
 
 .btn-flor {
-    padding: 15px;
-    border: 3px solid var(--purple);
-    border-radius: 50%;
+    padding: 15px 25px;
+    border: 2px solid var(--vision-glow);
+    background: transparent;
+    color: var(--vision-glow);
     cursor: pointer;
     font-weight: bold;
-    color: white;
-    box-shadow: 3px 3px 0 var(--purple);
+    margin: 5px;
+    border-radius: 5px;
 }
 
-.flor-isabela { background: var(--pink); }
-.flor-mirabel { background: var(--blue); }
-.flor-dolores { background: var(--red); }
+.btn-flor:hover { background: var(--bruno-green); color: white; }
 
 .display {
     font-size: 1.5rem;
     padding: 15px;
-    border: 3px solid var(--purple);
+    border: 2px solid var(--sand);
     margin: 10px 0;
-    font-weight: bold;
-    background: #f0f0f0;
+    background: #111;
 }
 
-.num-caos { color: #b71c1c; }
-.num-magia { color: #1b5e20; }
+.num-caos { color: #888; }
+.num-magia { color: var(--vision-glow); text-shadow: 0 0 5px var(--vision-glow); }
+
+/* --- Animación de Pétalos/Arena --- */
+.petalo {
+    position: absolute;
+    top: -20px;
+    background-color: var(--vision-glow);
+    width: 10px;
+    height: 10px;
+    border-radius: 50% 0 50% 50%;
+    opacity: 0.8;
+    pointer-events: none;
+    animation: caer 3s linear forwards;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}

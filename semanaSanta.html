@@ -2,35 +2,36 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Semana Santa Madrigal 🏖️</title>
+    <title>Bruno Madrigal: Semana Santa ⏳</title>
     <link rel="stylesheet" href="encanto.css">
 </head>
-<body>
+<body data-theme="dark">
     <div class="casita-container">
         <header>
-            <h1 class="titulo-encanto">Plan de Milagros</h1>
-            <div id="la-vela" class="vela-madridgal">🕯️</div>
+            <h1 class="titulo-encanto">Visiones de Bruno</h1>
+            <div id="la-vela" class="vela-madridgal">⏳</div>
         </header>
         
         <div class="zona-pruebas">
-            <p>¡Toca una flor para organizar el itinerario!</p>
+            <p>¡Toca una losa de profecía para ver el futuro!</p>
             <div class="botonera-flores">
-                <button class="btn-flor flor-isabela" onclick="ejecutarPruebaVisual(1)">Test 1</button>
-                <button class="btn-flor flor-mirabel" onclick="ejecutarPruebaVisual(2)">Test 2</button>
-                <button class="btn-flor flor-dolores" onclick="ejecutarPruebaVisual(3)">Test 3</button>
+                <button class="btn-flor flor-isabela" onclick="ejecutarPruebaVisual(1)">Visión 1</button>
+                <button class="btn-flor flor-mirabel" onclick="ejecutarPruebaVisual(2)">Visión 2</button>
+                <button class="btn-flor flor-dolores" onclick="ejecutarPruebaVisual(3)">Visión 3</button>
             </div>
         </div>
 
         <div class="tablero-resultados">
             <div class="sector">
-                <h3>Actividades Originales</h3>
+                <h3>Fragmentos del Pasado</h3>
                 <div id="output-caos" class="display num-caos">[]</div>
             </div>
             <div class="sector">
-                <h3>Actividades Preparadas</h3>
+                <h3>Profecía Revelada</h3>
                 <div id="output-magia" class="display num-magia">[]</div>
             </div>
         </div>
+        <div id="contenedor-petalos"></div>
     </div>
 
     <audio id="snd-magia" src="https://assets.mixkit.co/active_storage/sfx/1435/1435-preview.mp3"></audio>

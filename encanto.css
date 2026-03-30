@@ -1,0 +1,67 @@
+:root {
+    --purple: #4a148c;
+    --gold: #ffd700;
+    --pink: #ff80ab;
+    --blue: #4dd0e1;
+    --red: #ff5252;
+}
+
+body {
+    background-color: #fdf0d5;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    font-family: 'Verdana', sans-serif;
+}
+
+.casita-container {
+    background: white;
+    padding: 30px;
+    border: 6px solid var(--purple);
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 12px 12px 0px rgba(74, 20, 140, 0.2);
+}
+
+.titulo-encanto {
+    font-size: 2.5rem;
+    color: white;
+    -webkit-text-stroke: 1px var(--purple);
+    text-shadow: 3px 3px 0 var(--purple);
+}
+
+.vela-madridgal { font-size: 3.5rem; margin: 10px 0; }
+
+.vela-prendida { animation: brillo 1s ease; }
+
+@keyframes brillo {
+    50% { transform: scale(1.3); text-shadow: 0 0 30px var(--gold); }
+}
+
+.botonera-flores { display: flex; gap: 10px; justify-content: center; margin-top: 15px; }
+
+.btn-flor {
+    padding: 15px;
+    border: 3px solid var(--purple);
+    border-radius: 50%;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    box-shadow: 3px 3px 0 var(--purple);
+}
+
+.flor-isabela { background: var(--pink); }
+.flor-mirabel { background: var(--blue); }
+.flor-dolores { background: var(--red); }
+
+.display {
+    font-size: 1.5rem;
+    padding: 15px;
+    border: 3px solid var(--purple);
+    margin: 10px 0;
+    font-weight: bold;
+    background: #f0f0f0;
+}
+
+.num-caos { color: #b71c1c; }
+.num-magia { color: #1b5e20; }
